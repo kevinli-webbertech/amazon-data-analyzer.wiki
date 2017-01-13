@@ -28,7 +28,9 @@ https://www.amazon.com/Cycling-Backpack-Sunhiker-Resistant-Lightweight/dp/B00NR2
 
 The Element object which is <a> tag contains a ChildNode, and its content is the following, we would like to parse it, clean the data and save it to a String type.
 
+```
 [<img src="https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg" srcset="https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg 1x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US261_QL65_.jpg 1.5x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US348_QL65_.jpg 2x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US435_QL65_.jpg 2.5x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US500_QL65_.jpg 2.8735x" width="174" height="174" alt="Product Details" class="s-access-image cfMarker" onload="viewCompleteImageLoaded(this, new Date().getTime(), 24, false);" data-search-image-load data-csm-markers="af,cf">]
+```
 
 For example, 
 
