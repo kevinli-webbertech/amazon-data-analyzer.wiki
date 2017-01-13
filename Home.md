@@ -32,14 +32,16 @@ The Element object which is <a> tag contains a ChildNode, and its content is the
 [<img src="https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg" srcset="https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg 1x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US261_QL65_.jpg 1.5x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US348_QL65_.jpg 2x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US435_QL65_.jpg 2.5x, https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US500_QL65_.jpg 2.8735x" width="174" height="174" alt="Product Details" class="s-access-image cfMarker" onload="viewCompleteImageLoaded(this, new Date().getTime(), 24, false);" data-search-image-load data-csm-markers="af,cf">]
 ```
 
+
 For example, 
 
+```
 String imgURLs = "https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg,
 https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US174_.jpg,
 https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US261_QL65_.jpg,
 ....
 ";
-
+```
 4. create ProductItem object and add to the list. (Xinge, Xiaofeng, pending, Jan 13th)
 
 5. navigate into each product page to get bsr, rating..etc. (Xiaofeng, pending, Jan 13th)
