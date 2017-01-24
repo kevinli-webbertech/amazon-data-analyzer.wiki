@@ -55,7 +55,7 @@ https://images-na.ssl-images-amazon.com/images/I/412rbKi-MZL._AC_US261_QL65_.jpg
 For example,
 URL: https://www.amazon.com/ZOMAKE-Waterproof-Lightweight-Packable-Backpack/dp/B01DNGEORW/ref=sr_1_1?ie=UTF8&qid=1484254464&sr=8-1-spons&keywords=daypack&psc=1
 
-8. Write logger formatted data into log file. (Xinge, Jan 18th)
+8. Write logger formatted data into log file. (Xinge, Jan 18th, done)
 
 9. Hook mongo db and write data into it. (Xingge,Jan 18)
 SQL, NOSQL (mongodb, cassendra)
