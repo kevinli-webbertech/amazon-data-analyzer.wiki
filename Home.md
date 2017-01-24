@@ -61,6 +61,10 @@ URL: https://www.amazon.com/ZOMAKE-Waterproof-Lightweight-Packable-Backpack/dp/B
 SQL, NOSQL (mongodb, cassendra)
 MySQL(SQL DBMS), oracle(DBMS)
 
+10. In the main thread, write a random function to return 1-3 representing secs to pause, and let the thread thread to pause for random seconds (1-3) seconds.
+
+11. In the startService() call, make a boolean variable that is Synchronized, and move all the code from main() into the startService() call. After one iteration, make sure it will sleep randomly described in step 10. Let main() method call startService().
+
 ＝＝＝＝＝Second stage========
 
 1/ how to handle ip ban?
