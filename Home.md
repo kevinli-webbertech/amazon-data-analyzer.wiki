@@ -5,10 +5,6 @@ Issue: currently too small
 
 2. Handle multiple bsr (xiaofeng, done, high priority)
 
-3. In the main thread, write a random function to return 1-3 representing secs to pause, and let the thread thread to pause for random seconds (1-3) seconds. (xiaofeng done, high priority)
-
-4. Randomly selected the urls of products in each page. (xiaofeng, done, high priority)
-
 5. Write logger formatted data into log file. (xiaofeng, done, high priority)
 Issue: currently too many text to fill out
 
