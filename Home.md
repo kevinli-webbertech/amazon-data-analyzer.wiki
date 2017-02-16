@@ -1,29 +1,23 @@
 Amz data analyzer
 
-1. Get images URL (xiaofeng, pending)
+* Get images URL (xiaofeng, low priority)
 Issue: currently too small
 
-2. Handle multiple bsr (xiaofeng, done, high priority)
+* Handle multiple bsr
+Issue: junit test
 
-5. Write logger formatted data into log file. (xiaofeng, done, high priority)
-Issue: currently too many text to fill out
+* Implement exception handling for ip ban in setDocument
+Issue: NPE (can email notification work?)
 
-6. Exception class (xiaofeng, pending, low priority)
+* Implement threshold
 
-11. Write useful information(formatted) info to a file. Try to search for library for that. (high priority)
-a. need to format the data
-b. need to set a threshold for bsr to filter what products to write into this file
- 
-7. Hook mongo db and write data into it. (Xingge,Jan 18)
-SQL, NOSQL (mongodb, cassendra)
-MySQL(SQL DBMS), oracle(DBMS)
+* Implement the new algorithm to find the top 100 best selling items
 
-8. how to handle ip ban?
-change IP, how to do it automatically?
+* Do more research and sample of constructing the top selling URL from ground up (optimize algorithm)
+Issue: some secrete parameters
 
-9. what is the qid parameter? how to use it? what is the sr? 
+* What is the qid parameter? how to use it? what is the sr? 
 
 https://www.amazon.com/ZOMAKE-Waterproof-Lightweight-Packable-Backpack/dp/B01DNGEORW/ref=sr_1_1?ie=UTF8&qid=1484254464&sr=8-1-spons&keywords=daypack&psc=1
 
-10. construct the entry url (xiaofeng)
 
